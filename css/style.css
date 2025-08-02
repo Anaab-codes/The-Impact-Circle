@@ -1,0 +1,175 @@
+    :root {
+      --primary-color: #4a90e2;
+      --accent-color: #f39c12;
+      --bg-color: #fefefe;
+      --text-color: #2c3e50;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-color);
+      color: var(--text-color);
+      padding-top: 4rem;
+      line-height: 1.6;
+      transition: all 0.3s ease;
+
+      
+    }
+    header, section, footer {
+      max-width: 800px;
+      margin: 0 auto 2rem;
+      padding: 0 1rem;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: var(--primary-color);
+      color: white;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 1rem;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 50%;
+      transform: translateX(-50%) scaleX(0);
+      transform-origin: center;
+      width: 80%;
+      height: 2px;
+      background: white;
+      transition: transform 0.3s ease;
+    }
+    nav a:hover::after {
+      transform: translateX(-50%) scaleX(1);
+    }
+    nav a.active::after {
+      transform: translateX(-50%) scaleX(1);
+    }
+    h1 {
+      color: var(--primary-color);
+    }
+    h2 {
+      color: var(--accent-color);
+      border-bottom: 2px solid var(--accent-color);
+      display: inline-block;
+      padding-bottom: 0.3rem;
+      margin-top: 2rem;
+    }
+
+
+    .banner{
+      position: relative;
+      width: 100%;
+      height: 800px;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      object-position: 50% 50%;
+    }
+
+
+
+     
+    .highlight {
+      background: #fff3cd;
+      padding: 1rem;
+      border-left: 5px solid var(--accent-color);
+      margin-top: 1rem;
+      border-radius: 8px;
+    }
+
+
+
+.donor-message {
+  background: #fff;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-left: 5px solid var(--primary-color);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.donor-message .name {
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-top: 0.5rem;
+}
+
+    form {
+      margin-top: 1rem;
+    }
+    form label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-top: 0.25rem;
+    }
+    form button {
+      background: var(--accent-color);
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      margin-top: 1rem;
+      cursor: pointer;
+    }
+    .social-links a {
+      margin-right: 1rem;
+      text-decoration: none;
+      color: var(--primary-color);
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+      padding: 1rem;
+    }
+    @media print {
+      nav { display: none; }
+      a[href]:after {
+        content: " (" attr(href) ")";
+      }
+    }
+
+
+    @media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 0.5rem;
+  }
+} 

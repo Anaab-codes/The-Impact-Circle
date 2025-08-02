@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Impact Circle - Impacting Lives</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#donate">Donate</a>
+    <a href="#testimonies">Testimonies</a>
+    <a href="#social">Social</a>
+  </nav>
+
+  <header>
+    <h1>The Impact Circle</h1>
+  </header>
+
+  
+    <div class="banner">
+      <img src="images/foundation_image.jpg" alt=" Eye red banner image">
+    </div>
+    
+
+  
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>The Impact Circle is a grassroots initiative focused on uplifting vulnerable families and individuals in our community. From food support to educational aid, we strive to bring tangible help and hope to those who need it most.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Info</h2>
+    <p><strong>Phone:</strong> +233 501 777 552</p>
+    <p><strong>Email:</strong> impactcircle@gmail.com</p>
+    <p><strong>Address:</strong> Kwabenya, Accra, Ghana</p>
+  </section>
+
+  <section id="donate">
+    <h2>Donation Methods</h2>
+    <p><strong>MTN MoMo:</strong> 0599030408 (Name: Impact Circle)</p>
+    <p><strong>Bank Transfer:</strong> ADB Bank, Acc No: 001234567890</p>
+    <p><strong>Cash Drop-Off:</strong> Available at my Residence on Saturdays</p>
+
+
+
+    <h3>Donate Online</h3>
+    <form id="donationForm" action="https://formspree.io/f/mkgzzkwg" donation-form" method="POST" data-netlify="true">
+      <label for="donor">Full Name</label>
+      <input type="text" id="donor" name="donor" required>
+
+      <label for="amount">Amount (GHS)</label>
+      <input type="number" id="amount" name="amount" required>
+
+      <label for="message">Message (Optional)</label>
+      <textarea id="message" name="message" rows="3"></textarea>
+
+      <button type="submit">Donate Now</button>
+    </form>
+  </section>
+
+<!-- <section id="donor-wall">
+  <h2>💬 Donor Wall</h2>
+  <form id="donorNoteForm">
+    <label for="note-name">Your Name</label>
+    <input type="text" id="note-name" placeholder="e.g., Sarah A." required>
+
+    <label for="note-message">Short Note</label>
+    <textarea id="note-message" rows="3" placeholder="In memory of my sister – keep up the great work!" required></textarea>
+
+    <button type="submit">Post Message</button>
+  </form>
+
+  <div class="donor-notes" id="donorNotes"></div>
+</section> -->
+
+  <section id="testimonies">
+    <h2>Testimonies</h2>
+    <div class="highlight">
+      <p><strong>"I was able to pay my school fees thanks to the foundation. May God bless all donors!"</strong></p>
+      <p>— Kofi Anaabono, Scholarship Beneficiary</p>
+    </div>
+    <div class="highlight">
+      <p><strong>"The food packs delivered during the lockdown helped my family survive hard times."</strong></p>
+      <p>— Kofi, Local Resident</p>
+    </div>
+    <div class="highlight">
+      <p><strong>"The portable Chamber And Hall helped me when i could not afford Accomodation on Campus."</strong></p>
+      <p>— Ama, Accomodation Beneficiary</p>
+    </div>
+  </section>
+
+  <section id="social">
+    <h2>Follow Us</h2>
+    <div class="social-links">
+      <a href="https://facebook.com/hopefoundation">Facebook</a>
+      <a href="https://instagram.com/hopefoundation">Instagram</a>
+      <a href="https://twitter.com/hope_foundation">Twitter</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 The Impact Circle | Designed for community support and outreach</p>
+  </footer>
+
+
+  
+  
+
+<!-- <script>
+    const navLinks = document.querySelectorAll('nav a');
+    const sections = document.querySelectorAll('section');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 80;
+        if (pageYOffset >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    const form = document.getElementById('donationForm');
+    const donorWall = document.getElementById('donor-wall');
+    form.addEventListener('submit', function(event) {
+      event.preventDefault();
+      alert('Thank you for your donation! We truly appreciate your support.');
+      donorWall.style.display = 'block';
+      donorWall.scrollIntoView({ behavior: 'smooth' });
+      form.reset();
+    });
+
+    const donorNoteForm = document.getElementById('donorNoteForm');
+    const donorNotes = document.getElementById('donorNotes');
+
+    donorNoteForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('note-name').value.trim();
+      const message = document.getElementById('note-message').value.trim();
+
+      if (name && message) {
+        const msg = document.createElement('div');
+        msg.className = 'donor-message';
+        msg.innerHTML = `<p>"${message}"</p><p class="name">— ${name}</p>`;
+        donorNotes.prepend(msg);
+        donorNoteForm.reset();
+
+        // Reset form
+      donorNoteForm.reset();
+
+      // Disable the form inputs and button
+      donorNoteForm.querySelectorAll('input, textarea').forEach(input => {
+        input.disabled = true;
+      });
+      postButton.disabled = true;
+
+      // Optional message
+      postButton.textContent = "Note Posted ✅";
+      postButton.style.backgroundColor = "#ccc";
+      postButton.style.cursor = "not-allowed";
+      }
+    });
+  </script> -->
+
+  <!-- <script>
+  // Highlight active nav
+  const navLinks = document.querySelectorAll('nav a');
+  const sections = document.querySelectorAll('section');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 80;
+      if (pageYOffset >= sectionTop) {
+        current = section.getAttribute('id');
+      }
+    });
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === `#${current}`) {
+        link.classList.add('active');
+      }
+    });
+  });
+
+  const form = document.getElementById('donationForm');
+  const donorWall = document.getElementById('donor-wall');
+  const donorNoteForm = document.getElementById('donorNoteForm');
+  const donorInputs = donorNoteForm.querySelectorAll('input, textarea');
+  const postButton = donorNoteForm.querySelector('button');
+
+  // 🟢 When donation is made
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    alert('Thank you for your donation! We truly appreciate your support.');
+
+    // Show donor wall
+    donorWall.style.display = 'block';
+    donorWall.scrollIntoView({ behavior: 'smooth' });
+
+    // ✅ Re-enable the message form in case it was locked before
+    donorInputs.forEach(input => input.disabled = false);
+    postButton.disabled = false;
+    postButton.textContent = "Post Message";
+    postButton.style.backgroundColor = ""; // restore style
+    postButton.style.cursor = "";
+    
+    // Reset the form
+    form.reset();
+  });
+
+  // 🔒 Lock after first message
+  donorNoteForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const name = document.getElementById('note-name').value.trim();
+    const message = document.getElementById('note-message').value.trim();
+
+    if (name && message) {
+      const msg = document.createElement('div');
+      msg.className = 'donor-message';
+      msg.innerHTML = `<p>"${message}"</p><p class="name">— ${name}</p>`;
+      document.getElementById('donorNotes').prepend(msg);
+
+      donorNoteForm.reset();
+
+      // Disable message inputs and button
+      donorInputs.forEach(input => input.disabled = true);
+      postButton.disabled = true;
+      postButton.textContent = "Note Posted ✅";
+      postButton.style.backgroundColor = "#ccc";
+      postButton.style.cursor = "not-allowed";
+    }
+  });
+</script> -->
+
+</body>
+</html>
+
+
+
+
+<!-- 
+ 1. Emotionally Engaging Homepage (Hero Section)
+📸 Full-screen video or photo carousel of real impact moments (smiling kids, volunteers, etc.)
+
+💬 A powerful tagline or quote:
+“Changing one life at a time. Join us.”
+
+🎯 CTA (Call-to-Action) button:
+➜ “Sponsor a Child” / “Donate Now” / “Volunteer Today”
+
+💖 2. Real-Time Impact Tracker
+Show live or regularly updated impact numbers:
+
+✅ Number of people helped this month
+
+✅ Meals served / Projects funded
+
+✅ Progress bar toward donation goals
+(You can animate this with JavaScript)
+
+📸 3. Interactive Photo/Video Testimonies
+Let users hover over photos of beneficiaries to hear or read short stories:
+
+✨ “Before and after” stories
+
+🎥 Short testimonial clips (2–5 seconds)
+
+🔥 4. Donation Personalization
+Let users choose what their donation goes toward:
+
+🥪 $10 = Meals for 5 kids
+
+📚 $20 = School supplies
+
+🧺 $50 = Clothing bundles
+
+Use toggle switches or buttons to select purpose.
+
+🌈 5. Story Map or “Impact Map”
+Show a clickable map where projects are happening:
+
+User clicks a location (e.g., “Kumasi”) to see what’s happening there
+
+Displays photos, success stories, or ongoing needs
+
+👥 6. Volunteer/Member Dashboard
+If your charity involves volunteers or partners:
+
+Let users log in to track hours
+
+Earn badges or certificates
+
+View upcoming events they’ve registered for
+
+🧾 7. Dynamic Testimonials Wall
+Show a grid of rotating quotes from donors, volunteers, and beneficiaries
+
+Highlight both gratitude and impact
+
+🌗 8. Light/Dark Mode Toggle
+Add a theme switcher to show you care about user experience — plus it’s trendy!
+
+📨 9. Digital Wall of Donors
+Let donors leave a short note (optional) when donating — display them live on the site:
+
+💬 “In memory of my sister – keep up the great work!” — Sarah A. -->

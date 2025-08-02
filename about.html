@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - The Impact Circle</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    .about-section {
+      padding: 60px 20px;
+      background-color: #ffffff;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h1, h2 {
+      color: #4a90e2;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li::before {
+      content: "✔️ ";
+      margin-right: 8px;
+      color: #4a90e2;
+    }
+
+    .mission-vision {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .mission, .vision, .story, .values, .programs, .impact, .team, .testimonials, .cta {
+      margin-bottom: 40px;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      text-align: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .stats h3 {
+      font-size: 2.5em;
+      color: #4a90e2;
+    }
+
+    .team-members {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .member {
+      flex: 1 1 150px;
+      text-align: center;
+    }
+
+    .member img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    blockquote {
+      background-color: #e6f4ea;
+      border-left: 5px solid #4a90e2;
+      padding: 15px 20px;
+      margin-bottom: 15px;
+      font-style: italic;
+    }
+
+    .cta {
+      text-align: center;
+    }
+
+    .donate-btn {
+      display: inline-block;
+      background-color: #4a90e2;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+
+    .donate-btn:hover {
+      background-color: #4a90e2;
+    }
+
+    @media (max-width: 768px) {
+      .mission-vision {
+        flex-direction: column;
+      }
+
+      .stats {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .team-members {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<section class="about-section">
+  <div class="container">
+    <h1>About The Impact Circle</h1>
+    <p>The Impact Circle is a grassroots initiative focused on uplifting vulnerable families and individuals in our community. From food support to educational aid, we strive to bring tangible help and hope to those who need it most.
+    </p>
+
+
+
+
+    <div class="mission-vision">
+      <div class="mission">
+        <h2>Our Mission</h2>
+        <p>To uplift underprivileged communities by providing access to education, healthcare, and sustainable development resources.</p>
+      </div>
+      <div class="vision">
+        <h2>Our Vision</h2>
+        <p>A world where every individual has the opportunity to thrive, regardless of background or circumstance.</p>
+      </div>
+    </div>
+
+    <div class="values">
+      <h2>Our Core Values</h2>
+      <ul>
+        <li>Compassion</li>
+        <li>Transparency</li>
+        <li>Empowerment</li>
+        <li>Collaboration</li>
+        <li>Innovation</li>
+      </ul>
+    </div>
+
+    <div class="story">
+      <h2>Our Story</h2>
+      <p>Founded in 2020 by social entrepreneur Kofi Anaabono, The Impact Circle began as a small food drive in Accra, Ghana. Today, it has grown into a movement committed to holistic community transformation.</p>
+    </div>
+
+    <div class="programs">
+      <h2>What We Do</h2>
+      <ul>
+        <li>📚 Educational Scholarships and Mentorship</li>
+        <li>🍽️ Monthly Food & Sanitation Drives</li>
+        <li>🏥 Mobile Health Clinics in Rural Areas</li>
+        <li>🌱 Skills Training & Entrepreneurship Programs</li>
+      </ul>
+    </div>
+
+    <div class="impact">
+      <h2>Our Impact</h2>
+      <div class="stats">
+        <div>
+          <h3>500+</h3>
+          <p>Lives Impacted</p>
+        </div>
+        <div>
+          <h3>20+</h3>
+          <p>Communities Reached</p>
+        </div>
+        <div>
+          <h3>150+</h3>
+          <p>Volunteers Empowered</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="team">
+      <h2>Meet the Team</h2>
+      <div class="team-members">
+        <div class="member">
+          <img src="images/profile_pic.jpg" alt="Kofi Anaabono">
+          <p><strong>Kofi Anaabono</strong><br>Founder & Director</p>
+        </div>
+        <div class="member">
+          <img src="images/profile_pic.jpg" alt="Koo Emma">
+          <p><strong>Koo Emma</strong><br>Program Coordinator</p>
+        </div>
+        <div class="member">
+          <img src="images/profile_pic.jpg" alt="Mary Agyemang">
+          <p><strong>Mary Agyemang</strong><br>Health Outreach Lead</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonials">
+      <h2>What People Are Saying</h2>
+      <blockquote>
+        "Thanks to The Impact Circle, I was able to go back to school and become the first graduate in my family." – Amina, beneficiary
+      </blockquote>
+      <blockquote>
+        "Volunteering here changed my life. I now believe I can make a real difference." – Kwame, volunteer
+      </blockquote>
+    </div>
+
+    <div class="cta">
+      <h2>Get Involved</h2>
+      <p>Be a part of the change. <a href="index2.html#donate" class="donate-btn">Support Our Work</a></p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
